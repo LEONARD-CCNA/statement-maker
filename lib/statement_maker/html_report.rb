@@ -31,7 +31,7 @@ module StatementMaker
       <section><h1>Notes</h1><ol>
       <%- @s.notes.each do |n| -%>
       <li><strong><%= h n.title %></strong>: <%= h n.working %>
-      <%- n.entries.each do |name, amount| -%><div class="<%= amount.positive? ? "dr" : "cr" %>"><%= amount.positive? ? "Dr" : "Cr" %> <%= h name %> <%= Money.format(amount.abs) %></div><%- end -%></li>
+      <%- n.postings.each do |name, amount| -%><div class="<%= amount.positive? ? "dr" : "cr" %>"><%= amount.positive? ? "Dr" : "Cr" %> <%= h name %> <%= Money.format(amount.abs) %></div><%- end -%></li>
       <%- end -%>
       </ol><h1>Ratios</h1><table>
       <%- @s.ratios.each do |name, value| -%><tr><td><%= name %></td><td><%= value || "n/a" %></td></tr>

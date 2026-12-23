@@ -4,7 +4,7 @@ require "yaml"
 
 module StatementMaker
   # One working note: what was adjusted, how the figure was reached, and the double entry it made.
-  Note = Struct.new(:number, :title, :working, :entries)
+  Note = Struct.new(:number, :title, :working, :postings)
 
   # Applies the year-end adjustments to a trial balance. Every one is posted as a balanced double entry.
   class Adjustments

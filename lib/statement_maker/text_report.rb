@@ -40,7 +40,7 @@ module StatementMaker
     def notes
       ["Notes\n#{"=" * WIDTH}", *@s.notes.map do |n|
         ["#{n.number}. #{n.title}: #{n.working}",
-         *n.entries.map { |name, amount| "     #{amount.positive? ? "Dr" : "  Cr"} #{name} #{Money.format(amount.abs)}" }].join("\n")
+         *n.postings.map { |name, amount| "     #{amount.positive? ? "Dr" : "  Cr"} #{name} #{Money.format(amount.abs)}" }].join("\n")
       end].join("\n")
     end
 
