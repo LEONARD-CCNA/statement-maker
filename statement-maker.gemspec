@@ -7,7 +7,7 @@ Gem::Specification.new do |s|
   s.authors = ["Leonard Kiprotich"]
   s.license = "MIT"
   s.homepage = "https://github.com/LEONARD-CCNA/statement-maker"
-  s.required_ruby_version = ">= 3.2"
+  s.required_ruby_version = ">= 3.3"
   s.files = Dir["lib/**/*", "exe/*", "README.md", "LICENSE"]
   s.bindir = "exe"
   s.executables = ["statement-maker"]

@@ -56,7 +56,7 @@ The same command also prints the statement of financial position, the notes and 
 
 ## Try it
 
-You need Ruby 3.2 or later.
+You need Ruby 3.3 or later.
 
 ```bash
 git clone https://github.com/LEONARD-CCNA/statement-maker && cd statement-maker
