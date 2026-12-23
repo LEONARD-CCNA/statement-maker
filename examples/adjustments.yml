@@ -1,0 +1,13 @@
+business: Jirani Hardware
+year_end: 31 December 2025
+adjustments:
+  - { kind: closing inventory, amount: 212000 }
+  - { kind: accrued expense, account: Electricity and water, amount: 6200 }
+  - { kind: prepaid expense, account: Insurance, amount: 13500 }
+  - { kind: accrued income, account: Rent income, amount: 30000 }
+  - { kind: depreciation, asset: Shop fittings, rate: 10 }
+  - { kind: depreciation, asset: Delivery van, rate: 25, method: reducing balance }
+  - { kind: write off debt, customer: A closed kiosk, amount: 8000 }
+  - { kind: allowance for doubtful debts, percent: 4 }
+  - { kind: inventory lost, reason: flood, cost: 28000, insurance: 21000 }
+  - { kind: goods taken by owner, cost: 9000 }

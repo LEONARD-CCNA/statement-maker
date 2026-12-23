@@ -1,0 +1,24 @@
+account,category,debit,credit
+Sales,sales,,2480000
+Returns inwards,returns inwards,30000,
+Opening inventory,opening inventory,186000,
+Purchases,purchases,1395000,
+Returns outwards,returns outwards,,15000
+Carriage inwards,carriage inwards,42000,
+Rent income,other income,,150000
+Salaries and wages,expense,348000,
+Electricity and water,expense,66000,
+Insurance,expense,54000,
+Delivery costs,expense,41500,
+Shop building,non-current asset,1800000,
+Shop fittings,non-current asset,360000,
+Delivery van,non-current asset,900000,
+Accumulated depreciation: shop fittings,accumulated depreciation,,72000
+Accumulated depreciation: delivery van,accumulated depreciation,,225000
+Trade receivables,receivables,208000,
+Allowance for doubtful debts,allowance for doubtful debts,,6500
+Bank,bank,97500,
+Capital,capital,,2101500
+Drawings,drawings,120000,
+Bank loan,non-current liability,,400000
+Trade payables,current liability,,180000
